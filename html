@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>University Timetable Resolver</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOP NAVIGATION -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">UT</span>
+            <div>
+                <h2>UniSchedule</h2>
+                <p>Timetable Conflict Resolver</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#home" class="active">Dashboard</a>
+            <a href="#courses">Courses</a>
+            <a href="#structures">Data Structures</a>
+            <a href="#conflicts">Conflicts</a>
+            <a href="#timetable">Timetable</a>
+        </nav>
+
+        <div class="profile">
+            <span class="profile-circle">A</span>
+            <span>Admin</span>
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- DASHBOARD INTRODUCTION -->
+        <section class="welcome" id="home">
+            <div>
+                <p class="small-heading">UNIVERSITY MANAGEMENT SYSTEM</p>
+                <h1>University Timetable Dashboard</h1>
+                <p>
+                    Manage courses, detect scheduling conflicts
+                    and generate university timetables.
+                </p>
+            </div>
+
+            <div class="semester-box">
+                <span>Current Semester</span>
+                <h3>3rd Semester</h3>
+                <p>BS Software Engineering</p>
+            </div>
+        </section>
+
+
+        <!-- DASHBOARD STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">📚</div>
+                <p>Total Courses</p>
+                <h2>08</h2>
+                <span>All registered courses</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>Available Courses</p>
+                <h2>04</h2>
+                <span>Ready for scheduling</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon red">✕</div>
+                <p>Unavailable Courses</p>
+                <h2>04</h2>
+                <span>Not ready for scheduling</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">👥</div>
+                <p>Total Students</p>
+                <h2>35</h2>
+                <span>BSCS-3A</span>
+            </div>
+
+        </section>
+
+
+        <!-- UNIVERSITY INFORMATION -->
+        <section class="panel">
+            <div class="section-heading">
+                <div>
+                    <h2>University Information</h2>
+                    <p>Basic academic information</p>
+                </div>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <span>University</span>
+                    <strong>National University</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Department</span>
+                    <strong>Computer Science</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Student Group</span>
+                    <strong>BSCS-3A</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Classrooms</span>
+                    <strong>101, 102, 103, 104</strong>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- COURSE MANAGEMENT -->
+        <section class="panel" id="courses">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Course Management</h2>
+                    <p>Available and unavailable university courses</p>
+                </div>
+            </div>
+
+            <!-- COURSE SEARCH -->
+            <div class="search-area">
+                <input
+                    type="text"
+                    id="courseSearch"
+                    placeholder="Enter course name or course code..."
+                >
+
+                <button type="button" class="primary-btn">
+                    Search Course
+                </button>
+            </div>
+
+            <!-- AVAILABLE COURSES -->
+            <h3 class="subheading">Available Courses</h3>
+
+            <div class="course-grid">
+
+                <div class="course-card">
+                    <div class="course-top">
+                        <span class="course-code">DS</span>
+                        <span class="status available">Available</span>
+                    </div>
+                    <h3>Data Structures</h3>
+                    <p>Teacher: Mr. Ahmed Khan</p>
+                    <p>Group: BSCS-3A</p>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-top">
+                        <span class="course-code">DB</span>
+                        <span class="status available">Available</span>
+                    </div>
+                    <h3>Database Systems</h3>
+                    <p>Teacher: Ms. Sana Ali</p>
+                    <p>Group: BSCS-3A</p>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-top">
+                        <span class="course-code">LA</span>
+                        <span class="status available">Available</span>
+                    </div>
+                    <h3>Linear Algebra</h3>
+                    <p>Teacher: Mr. Usman Malik</p>
+                    <p>Group: BSCS-3A</p>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-top">
+                        <span class="course-code">TW</span>
+                        <span class="status available">Available</span>
+                    </div>
+                    <h3>Technical Writing</h3>
+                    <p>Teacher: Ms. Ayesha Noor</p>
+                    <p>Group: BSCS-3A</p>
+                </div>
+
+            </div>
+
+
+            <!-- UNAVAILABLE COURSES -->
+            <h3 class="subheading">Unavailable Courses</h3>
+
+            <div class="course-grid">
+
+                <div class="course-card">
+                    <div class="course-top">
+                        <span class="course-code">MIN</span>
+                        <span class="status unavailable">Unavailable</span>
+                    </div>
+                    <h3>Mathematics for IT</h3>
+                    <p>Teacher: Mr. Hamza Shah</p>
+                    <p>Group: BSCS-3A</p>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-top">
+                        <span class="course-code">ITC</span>
+                        <span class="status unavailable">Unavailable</span>
+                    </div>
+                    <h3>Introduction to Computing</h3>
+                    <p>Teacher: Ms. Fatima Ahmed</p>
+                    <p>Group: BSCS-3A</p>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-top">
+                        <span class="course-code">ISL</span>
+                        <span class="status unavailable">Unavailable</span>
+                    </div>
+                    <h3>Islamic Studies</h3>
+                    <p>Teacher: Mr. Bilal Hussain</p>
+                    <p>Group: BSCS-3A</p>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-top">
+                        <span class="course-code">SEP</span>
+                        <span class="status unavailable">Unavailable</span>
+                    </div>
+                    <h3>Software Engineering Principles</h3>
+                    <p>Teacher: Ms. Hira Tariq</p>
+                    <p>Group: BSCS-3A</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DATA STRUCTURES -->
+        <section class="panel" id="structures">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Data Structures Used</h2>
+                    <p>Data structures used in the timetable resolver</p>
+                </div>
+            </div>
+
+            <div class="ds-grid">
+
+                <div class="ds-card">
+                    <h3>ArrayList</h3>
+                    <p>Stores all university courses.</p>
+                </div>
+
+                <div class="ds-card">
+                    <h3>LinkedList</h3>
+                    <p>Maintains the scheduling waiting list.</p>
+                </div>
+
+                <div class="ds-card">
+                    <h3>HashMap</h3>
+                    <p>Searches courses using their course codes.</p>
+                </div>
+
+                <div class="ds-card">
+                    <h3>HashSet</h3>
+                    <p>Prevents duplicate course codes.</p>
+                </div>
+
+                <div class="ds-card">
+                    <h3>PriorityQueue</h3>
+                    <p>Prioritizes courses with more conflicts.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONFLICT MANAGEMENT -->
+        <section class="panel" id="conflicts">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Conflict Management</h2>
+                    <p>Check possible timetable conflicts</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="conflictCourse">Select Course</label>
+                    <select id="conflictCourse">
+                        <option value="">Choose a course...</option>
+                        <option>DS - Data Structures</option>
+                        <option>DB - Database Systems</option>
+                        <option>LA - Linear Algebra</option>
+                        <option>TW - Technical Writing</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="conflictType">Conflict Type</label>
+                    <select id="conflictType">
+                        <option value="">Select conflict type...</option>
+                        <option>Teacher Conflict</option>
+                        <option>Room Conflict</option>
+                        <option>Student Group Conflict</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button type="button" class="primary-btn">
+                Check Conflicts
+            </button>
+
+            <div class="result-placeholder">
+                <p>Conflict detection results will appear here.</p>
+            </div>
+
+        </section>
+
+
+        <!-- TIMETABLE ALGORITHMS -->
+        <section class="panel" id="timetable">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Timetable Generation</h2>
+                    <p>Select an algorithm and timetable options</p>
+                </div>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="algorithm">Select Algorithm</label>
+                    <select id="algorithm">
+                        <option value="">Choose an algorithm...</option>
+                        <option>Greedy Algorithm</option>
+                        <option>Backtracking Algorithm</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="room">Select Classroom</label>
+                    <select id="room">
+                        <option value="">Choose a classroom...</option>
+                        <option>Room 101</option>
+                        <option>Room 102</option>
+                        <option>Room 103</option>
+                        <option>Room 104</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="day">Select Day</label>
+                    <select id="day">
+                        <option value="">Choose a day...</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Select Time Slot</label>
+                    <select id="time">
+                        <option value="">Choose a time slot...</option>
+                        <option>09:00 AM - 10:00 AM</option>
+                        <option>10:00 AM - 11:00 AM</option>
+                        <option>11:00 AM - 12:00 PM</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="algorithm-buttons">
+
+                <button type="button" class="greedy-btn">
+                    Generate Greedy Timetable
+                </button>
+
+                <button type="button" class="backtracking-btn">
+                    Generate Backtracking Timetable
+                </button>
+
+            </div>
+
+            <div class="result-placeholder">
+                <p>Generated timetable will appear here.</p>
+            </div>
+
+        </section>
+
+
+        <!-- SAMPLE TIMETABLE -->
+        <section class="panel">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Sample Timetable</h2>
+                    <p>Example timetable layout</p>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course</th>
+                            <th>Teacher</th>
+                            <th>Day</th>
+                            <th>Time</th>
+                            <th>Room</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Data Structures</td>
+                            <td>Mr. Ahmed Khan</td>
+                            <td>Monday</td>
+                            <td>09:00 - 10:00</td>
+                            <td>101</td>
+                        </tr>
+
+                        <tr>
+                            <td>Database Systems</td>
+                            <td>Ms. Sana Ali</td>
+                            <td>Tuesday</td>
+                            <td>10:00 - 11:00</td>
+                            <td>102</td>
+                        </tr>
+
+                        <tr>
+                            <td>Linear Algebra</td>
+                            <td>Mr. Usman Malik</td>
+                            <td>Wednesday</td>
+                            <td>09:00 - 10:00</td>
+                            <td>103</td>
+                        </tr>
+
+                        <tr>
+                            <td>Technical Writing</td>
+                            <td>Ms. Ayesha Noor</td>
+                            <td>Thursday</td>
+                            <td>11:00 - 12:00</td>
+                            <td>104</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="sample-note">
+                Note: This is sample timetable data.
+                Java will generate the actual timetable later.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>UniSchedule</h3>
+        <p>University Timetable Conflict Resolver</p>
+        <p>BS Computer Science | 3rd Semester</p>
+        <p class="copyright">© 2026 University Project</p>
+    </footer>
+
+</body>
+</html>
